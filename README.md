@@ -72,5 +72,5 @@ I'm a B.Tech Computer Science & Engineering (AI/ML) student with a deep interest
 
 ---
 
-![3D Contributions](./profile-3d-contrib/profile-green-animate.svg)
+![3D Contributions](./profile-3d-contrib/profile-night-rainbow.svg)
 
