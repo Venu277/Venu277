@@ -3,7 +3,7 @@
 
 
 <p align="center">
-  <img src="https://media.tenor.com/Jm8mDWFO9_0AAAAi/spider-man.gif" />
+  <img src="https://media.tenor.com/fOD0TBLKQg8AAAAi/spider-man-no-way-home-marvel-studios.gif" />
 </p>
 
 **Computer Science Undergrad | AI & ML Enthusiast | Systems & Vision Builder**
