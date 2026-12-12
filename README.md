@@ -3,7 +3,7 @@
 
 
 <p align="center">
-  <img src="https://media.tenor.com/rbx3ph5SLRUAAAAi/pikachu-pokemon.gif" />
+  <img src="https://media.tenor.com/Jm8mDWFO9_0AAAAi/spider-man.gif" />
 </p>
 
 **Computer Science Undergrad | AI & ML Enthusiast | Systems & Vision Builder**
