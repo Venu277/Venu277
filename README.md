@@ -30,8 +30,6 @@ I'm a B.Tech Computer Science & Engineering (AI/ML) student with a deep interest
 </p>
 
 ---
-
-<p align="center">
   
 ### 🛠️ Languages & Technologies
 
@@ -51,8 +49,6 @@ I'm a B.Tech Computer Science & Engineering (AI/ML) student with a deep interest
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
 </div>
-
-<p/>
 
 ---
 
