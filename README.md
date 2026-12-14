@@ -53,15 +53,6 @@ I'm a B.Tech Computer Science & Engineering (AI/ML) student with a deep interest
 
 ---
 
-### 📊 GitHub Contributions
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Venu277&theme=tokyonight" alt="GitHub Streak" />
-</p>
-
-![3D Contributions](./profile-3d-contrib/profile-night-rainbow.svg)
-
----
 
 ### 📊 GitHub Contributions
 
