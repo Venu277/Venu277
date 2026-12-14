@@ -25,7 +25,7 @@ I'm a B.Tech Computer Science & Engineering (AI/ML) student with a deep interest
 
 ---
 <p align="center">
-  <img src="./profile-3d-contrib/profile-night-green.svg" width="46%" alt="3D Contributions" />
+  <img src="./profile-3d-contrib/profile-night-green.svg" width="70%" alt="3D Contributions" />
 </p>
 
 ---
