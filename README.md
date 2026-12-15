@@ -60,7 +60,7 @@ I'm a B.Tech Computer Science & Engineering (AI/ML) student with a deep interest
   </a>
   <br />
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,vscode,css,html,vercel&perline=11" />
+    <img src="https://skillicons.dev/icons?i=git,pytorch,vscode,css,html,vercel&perline=11" />
   </a>
 </p>
 
