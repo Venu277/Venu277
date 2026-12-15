@@ -56,7 +56,7 @@ I'm a B.Tech Computer Science & Engineering (AI/ML) student with a deep interest
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,ts,py,java,nextjs,nodejs,&perline=11" />
+    <img src="https://skillicons.dev/icons?i=js,ts,py,java,nextjs,nodejs,windows&perline=11" />
   </a>
   <br />
   <a href="https://skillicons.dev">
