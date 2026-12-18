@@ -79,11 +79,5 @@ I'm a B.Tech Computer Science & Engineering (AI/ML) student with a deep interest
 
 ---
 <div align="center">
-<a href="https://www.gitanimals.org/en-US?utm_medium=image&utm_source=Venu277&utm_content=farm">
-<img
-  src="https://render.gitanimals.org/farms/Venu277"
-  width="600"
-  height="300"
-/>
-</a>
+
 </div>
