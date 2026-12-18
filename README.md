@@ -8,19 +8,6 @@
 
 **Computer Science Undergrad | AI & ML Enthusiast | Systems & Vision Builder**
 
----
-
-<div align="center">
-<a href="https://www.gitanimals.org/en_US?utm_medium=image&utm_source=Venu277&utm_content=line">
-  <img
-    src="https://render.gitanimals.org/lines/Venu277"
-    width="600"
-    height="120"
-    alt="GitAnimals Line"
-  />
-</a>
-</div>
-
 
 ---
 
@@ -42,6 +29,20 @@ I'm a B.Tech Computer Science & Engineering (AI/ML) student with a deep interest
 <p align="center">
   <img src="./profile-3d-contrib/profile-night-green.svg" width="65%" alt="3D Contributions" />
 </p>
+
+---
+
+<div align="center">
+<a href="https://www.gitanimals.org/en_US?utm_medium=image&utm_source=Venu277&utm_content=line">
+  <img
+    src="https://render.gitanimals.org/lines/Venu277"
+    width="600"
+    height="120"
+    alt="GitAnimals Line"
+  />
+</a>
+</div>
+
 
 ---
   
