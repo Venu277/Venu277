@@ -20,17 +20,6 @@ I'm a B.Tech Computer Science & Engineering (AI/ML) student with a deep interest
 
 ### 📊 GitHub Contributions
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Venu277&theme=hacker" width="50%" alt="GitHub Streak" />
-<p/>
-
----
-
-<p align="center">
-  <img src="./profile-3d-contrib/profile-night-green.svg" width="65%" alt="3D Contributions" />
-</p>
-
----
 
 <div align="center">
 <a href="https://www.gitanimals.org/en_US?utm_medium=image&utm_source=Venu277&utm_content=line">
@@ -42,6 +31,19 @@ I'm a B.Tech Computer Science & Engineering (AI/ML) student with a deep interest
   />
 </a>
 </div>
+
+---
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Venu277&theme=hacker" width="50%" alt="GitHub Streak" />
+<p/>
+
+---
+
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-green.svg" width="65%" alt="3D Contributions" />
+</p>
+
 
 
 ---
