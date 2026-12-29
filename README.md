@@ -22,21 +22,12 @@ I'm a B.Tech Computer Science & Engineering (AI/ML) student with a deep interest
 
 
 <div align="center">
-<a href="
-<a href="https://www.gitanimals.org/en-US?utm_medium=image&utm_source=Venu277&utm_content=line">
-  <img
-    src="https://render.gitanimals.org/lines/Venu277?pet-id=923250783151458132"
-    width="600"
-    height="120"
-  />
-</a>
-  ">
-  <img
-    src="https://render.gitanimals.org/lines/Venu277"
-    width="600"
-    height="120"
-    alt="GitAnimals Line"
-  />
+<a href="https://www.gitanimals.org/en-US?utm_medium=image&utm_source=Venu277&utm_content=farm">
+<img
+  src="https://render.gitanimals.org/farms/Venu277"
+  width="600"
+  height="300"
+/>
 </a>
 </div>
 
